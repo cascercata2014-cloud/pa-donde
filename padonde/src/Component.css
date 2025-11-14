@@ -1,0 +1,236 @@
+/* Fuente global Roboto */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Italic:wght@300&display=swap');
+
+/* Estilos generales */
+.main-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+}
+
+.logo-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 10px; /* Ajustable */
+}
+
+.logo {
+  max-width: 200px;
+  height: auto;
+}
+
+/* Barra de búsqueda */
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.search-bar {
+  display: flex;
+  width: 100%;
+  max-width: 500px;
+  background-color: #67d47a;
+  border-radius: 30px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  border: 2px solid #e0e0e0;
+}
+
+.search-input {
+  flex: 1;
+  padding: 15px 20px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: transparent;
+  color: #e70000;
+}
+
+.search-input::placeholder {
+  color: #3D597F;
+}
+
+/* Ajuste icono de búsqueda */
+.iconobusqueda {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  display: block;
+}
+
+.search-btn {
+  background-color: #67d47a;
+  width: 55px;
+  height: 55px;
+  padding: 0;
+  transition: background-color 0.3s ease;
+  border: none;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-btn:hover {
+  background-color: #52c068;
+}
+
+.divider {
+  border: none;
+  height: 1px;
+  background-color: #e0e0e0;
+  margin: 30px 0;
+}
+
+/* Estilos tarjetas */
+.card {
+  background-color: #f9f9f9;
+  border-radius: 20px;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.card-title {
+  background-color: #0d2949;
+  color: white;
+  padding: 15px 30px 15px 25px;
+  border-bottom-right-radius: 20px;
+  border-top-right-radius: 20px;
+  width: fit-content;
+  margin: 15px 0 0 -20px;
+  font-weight: bold;
+  font-size: 1rem; /* Ajustado */
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+  letter-spacing: 0.5px;
+}
+
+.card-content {
+  display: flex;
+  align-items: stretch;
+  border-radius: 0 0 20px 20px;
+  overflow: hidden;
+  min-height: 220px;
+}
+
+.card-content img {
+  width: 60%;
+  object-fit: cover;
+  min-height: 220px;
+}
+
+/* Caja de texto con Roboto Light Italic */
+.card-info-box {
+  width: 40%;
+  background-color: #0d2949;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 25px 20px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.card-info-box p {
+  font-size: 0.9rem; /* Ajustado */
+  margin-bottom: 20px;
+  line-height: 1.3;
+  color: white;
+}
+
+.btn {
+  background-color: #67d47a;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 20px;
+  cursor: pointer;
+  color: #0d2949;
+  font-weight: bold;
+  font-size: 0.85rem;
+  transition: 0.3s ease;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.btn:hover {
+  background-color: #52c068;
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVO */
+@media (max-width: 700px) {
+  .main-container {
+    padding: 15px;
+  }
+
+  .logo {
+    max-width: 180px;
+  }
+
+  .card-title {
+    font-size: 0.9rem;
+    padding: 12px 25px 12px 20px;
+    margin-left: -15px;
+  }
+
+  .card-content {
+    min-height: 180px;
+  }
+
+  .card-content img {
+    width: 50%;
+    min-height: 180px;
+    height: 180px;
+  }
+
+  .card-info-box {
+    width: 50%;
+    padding: 15px 10px;
+  }
+
+  .card-info-box p {
+    font-size: 0.8rem;
+  }
+
+  .btn {
+    font-size: 0.75rem;
+    padding: 6px 14px;
+  }
+}
+
+/* Pantallas muy pequeñas */
+@media (max-width: 480px) {
+  .card-content {
+    min-height: 160px;
+  }
+
+  .card-content img {
+    height: 160px;
+  }
+
+  .card-info-box p {
+    font-size: 0.75rem;
+  }
+
+  .btn {
+    font-size: 0.7rem;
+    padding: 5px 12px;
+  }
+
+  .card-title {
+    font-size: 0.85rem;
+    padding: 10px 18px;
+    margin-left: -12px;
+  }
+}

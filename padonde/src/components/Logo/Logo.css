@@ -1,0 +1,13 @@
+.logo-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 25px; 
+  margin-bottom: 10px;
+}
+
+.logo {
+  max-width: 160px;
+  height: auto;
+  display: block;
+}

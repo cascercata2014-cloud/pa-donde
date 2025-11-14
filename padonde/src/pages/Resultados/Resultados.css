@@ -1,0 +1,23 @@
+.resultados-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: "Roboto", sans-serif;
+  padding-bottom: 100px; /* espacio para bottom nav */
+  background: none !important; /* ← Limpia fondo */
+}
+
+.resultados-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  color: #0d2949;
+  text-align: left;
+}
+
+.resultados-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}

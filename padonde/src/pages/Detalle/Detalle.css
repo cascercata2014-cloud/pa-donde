@@ -1,0 +1,162 @@
+.detalle-container {
+  width: 100%;
+  padding-bottom: 120px;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+/* IMAGEN DEL SITIO */
+.detalle-site-image-container {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.detalle-site-image {
+  width: 85%;
+  border-radius: 18px;
+  display: block;
+  margin: 0 auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* DESCRIPCIÓN DEL SITIO */
+.detalle-description-text {
+  width: 85%;
+  margin: 15px auto 0 auto;
+  text-align: center;
+  font-size: 15px;
+  color: #374151;
+  line-height: 1.4;
+}
+
+
+/* TÍTULO DE UBICACIÓN (misma apariencia que opciones) */
+.detalle-ubicacion-title {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
+  font-size: 18px;
+  color: #0d2949;
+  width: 85%;
+  margin: 25px auto 10px auto; /* espacio arriba y centrado */
+  font-weight: bold;
+}
+
+/* TOP */
+.detalle-top-wrapper {
+  position: relative;
+}
+
+.detalle-back-btn {
+  position: absolute;
+  top: 18px;
+  left: 20px;
+  font-size: 26px;
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.detalle-top-title {
+  position: absolute;
+  top: 60px;
+  width: 100%;
+  text-align: center;
+  color: white;
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: bold;
+}
+
+/* UBICACIÓN */
+.detalle-location-btn {
+  background: #0d2949;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 12px;
+  margin-top: -25px;
+  cursor: pointer;
+}
+
+/* NUEVO BOTÓN: Abrir ubicación en Maps */
+.detalle-map-btn {
+  margin-top: 12px;
+  background: #0d2949;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  width: auto;      /* Evita que sea gigante */
+  display: inline-block;
+}
+
+/* MAPA REAL */
+.detalle-map-container {
+  display: flex;
+  flex-direction: column; /* Para colocar el botón debajo */
+  align-items: center;    /* Centra el mapa y el botón */
+  margin-top: 20px;
+}
+
+.real-map {
+  width: 85%;
+  height: 220px;
+  border-radius: 18px;
+  border: none;
+}
+
+/* OPCIONES */
+.detalle-options {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 85%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.detalle-option-wrapper {
+  width: 100%;
+}
+
+.detalle-option {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* Alinea icono + texto a la izquierda */
+  gap: 14px;
+  cursor: pointer;
+  color: #0d2949;
+  font-size: 18px;
+}
+
+.detalle-icon img {
+  width: 28px;
+  height: 28px;
+}
+
+/* INFO BOX */
+.detalle-info-box {
+  margin-top: 25px;
+  padding: 20px;
+  width: 85%;
+  background: #f3f4f6;
+  border-radius: 12px;
+  text-align: left;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.detalle-info-box h3 {
+  margin-bottom: 10px;
+  color: #0d2949;
+}
+
+.detalle-option-wrapper {
+  width: 100%;
+}

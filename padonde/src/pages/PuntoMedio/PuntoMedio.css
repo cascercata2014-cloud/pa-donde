@@ -1,0 +1,92 @@
+.pm-container {
+  width: 100%;
+  min-height: 100vh;
+  background: white;
+  padding-bottom: 120px; 
+  overflow-y: auto; /* 🔥 IMPORTANTE PARA EL SCROLL */
+  position: relative;
+}
+
+/* ---------- TÍTULO Y CURVA SUPERIOR ---------- */
+
+.pm-top-wrapper {
+  position: relative;
+  width: 100%;
+  height: 180px;
+}
+
+.pm-title {
+  position: absolute;
+  top: 70px;
+  width: 100%;
+  text-align: center;
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* ---------- DESCRIPCIÓN ---------- */
+
+.pm-description {
+  width: 85%;
+  margin: 40px auto 0 auto;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #333;
+  text-align: left;
+}
+
+/* ---------- INPUTS ---------- */
+
+.pm-inputs {
+  width: 85%;
+  margin: 25px auto 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* ---------- BOTÓN + ---------- */
+
+.pm-add-more {
+  width: 85%;
+  margin: 10px auto;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.pm-add-btn {
+  width: 32px;
+  height: 32px;
+  background: #0d2949;
+  color: white;
+  font-size: 22px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* ---------- BOTÓN BUSCAR ---------- */
+
+.pm-search-btn {
+  display: block;
+  width: 60%;
+  margin: 20px auto;
+  padding: 10px 0;
+  background: #7be7a2;
+  color: #0d2949;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.pm-error {
+  color: red;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 5px;
+}
+
